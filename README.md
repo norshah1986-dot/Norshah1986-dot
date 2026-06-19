@@ -1,4 +1,4 @@
-## Hi there 👋
+open
 
 <!--
 **norshah1986-dot/Norshah1986-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
